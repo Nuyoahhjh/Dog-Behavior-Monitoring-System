@@ -1,0 +1,44 @@
+# Data
+backend/data/
+backend/output/
+# backend/static/
+monitor.log
+server.log
+.monitor.pid
+.server.pid
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# PaddleDetection
+# backend/ppdet/
+# backend/configs/
+# 我们已经将 ppdet 和 configs 复制到 backend 目录作为依赖库
+# 如果你希望 git 仓库包含这些库以便别人 clone 后直接能用，就注释掉上面两行
+# 如果你希望保持仓库轻量，让用户自己下载依赖，就保留上面两行
+
+# Temporary
+tmp_*
+*.tmp
+*.bak

@@ -1,0 +1,5 @@
+opencv-python
+fastapi
+uvicorn
+paddledet>=2.5.0
+paddlepaddle>=2.4.0

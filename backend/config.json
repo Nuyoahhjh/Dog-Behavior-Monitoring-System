@@ -1,0 +1,6 @@
+{
+    "rtsp_url": "rtsp://admin:3c92e2@192.168.0.40:554/md0_0",
+    "check_interval": 2.0,
+    "use_gpu": false,
+    "save_low_risk": false
+}
